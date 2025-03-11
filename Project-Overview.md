@@ -15,7 +15,7 @@ I plan to use Raspberry Pi Zero 2 w.
 
 I do not plan to use any open source project other than the Yocto base platform packages.
 
-# Previously Discusses Content
+# Previously Discussed Content
 
 I plan to base my project on the 
 
