@@ -17,7 +17,7 @@ I do not plan to use any open source project other than the Yocto base platform 
 
 # Previously Discussed Content
 
-I plan to base my project on the 
+I plan to base my project on the Assignment 7 Part 2 Yocto implementation.
 
 # Source Code Organization
 
