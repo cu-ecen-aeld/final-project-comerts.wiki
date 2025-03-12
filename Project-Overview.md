@@ -5,11 +5,11 @@ The goal of this project is to implement a log proxy daemon which will receive l
 
 # Target Build System
 
-I plan to use Yocto.
+The target build system shall be Yocto.
 
 # Hardware Platform
 
-I plan to use Raspberry Pi Zero 2 w.
+Hardware platform shall be Raspberry Pi Zero 2 w.
 
 [Raspberry Pi Setup](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki)
 
@@ -22,8 +22,6 @@ I do not plan to use any open source project other than the Yocto base platform 
 I plan to base my project on the Assignment 7 Part 2 Yocto implementation.
 
 # Source Code Organization
-
-TBD: Modify the content below:
 
 Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-comerts)
 
