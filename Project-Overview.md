@@ -6,6 +6,8 @@ The goal of this project is to implement a log proxy daemon which will receive l
 The application shall read the following parameters from the configuration file log.conf at start-up:
 * Remote IP address 
 
+
+
 # Target Build System
 
 The target build system shall be Yocto.
