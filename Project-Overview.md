@@ -25,11 +25,17 @@ Hardware platform shall be Raspberry Pi Zero 2 w.
 
 # Open Source Projects Used
 
-I do not plan to use any open source project other than the Yocto base platform packages.
+* Yocto base platform packages.
+* The [dropbear](https://matt.ucc.asn.au/dropbear/dropbear.html) package
 
 # Previously Discussed Content
 
 The project shall be based on the Assignment 7 Part 2 Yocto implementation.
+
+* Integration of the Yocto build system
+* Developing a Linux userspace application
+* Creating a userspace network connection in Linux
+* Linux file handling
 
 # Source Code Organization
 
