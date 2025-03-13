@@ -1,10 +1,12 @@
-# Overview
+## Overview
 _TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions._
 
 The goal of this project is to implement a log proxy daemon which will receive log messages from multiple processes running in the user space, through IPC. The log proxy shall relay the log messages to a log monitoring application at a configurable IP address, in UDP packets.
 
 The application shall read the following parameters from the configuration file log.conf at start-up:
 * Remote IP address 
+
+## Motivation
 
 
 
