@@ -15,7 +15,7 @@ Log messages are used for monitoring the status of embedded systems. They are cr
 
 # Target Build System
 
-The target build system shall be Yocto.
+The target build system shall be Yocto (Kirkstone).
 
 # Hardware Platform
 
