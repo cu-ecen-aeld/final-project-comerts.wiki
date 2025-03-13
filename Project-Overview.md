@@ -47,7 +47,7 @@ The course content shall be extended in the following context:
 
 Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-comerts)
 
-Application code will be hosted in a repository at (https://github.com/comerts/log-proxy)
+Application code will be hosted at (https://github.com/comerts/log-proxy)
 
 # Schedule Page
 
