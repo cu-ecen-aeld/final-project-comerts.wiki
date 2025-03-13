@@ -33,9 +33,15 @@ Hardware platform shall be Raspberry Pi Zero 2 w.
 The project shall be based on the Assignment 7 Part 2 Yocto implementation.
 
 * Integration of the Yocto build system
-* Developing a Linux userspace application
+* Development of a Linux userspace application
 * Creating a userspace network connection in Linux
 * Linux file handling
+
+# New Content
+
+The course content shall be extended in the following context:
+
+* Inter-Process Communication
 
 # Source Code Organization
 
