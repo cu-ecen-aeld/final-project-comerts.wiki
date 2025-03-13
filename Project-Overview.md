@@ -22,7 +22,7 @@ I do not plan to use any open source project other than the Yocto base platform 
 
 # Previously Discussed Content
 
-The project shall base on the Assignment 7 Part 2 Yocto implementation.
+The project shall be based on the Assignment 7 Part 2 Yocto implementation.
 
 # Source Code Organization
 
