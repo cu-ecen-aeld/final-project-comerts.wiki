@@ -53,3 +53,7 @@ Application code will be hosted in a repository at (https://github.com/comerts/l
 
 TBD: Include link to shared schedule wiki page below.
 
+#Future Work
+
+Security concepts like encription and decription of the log messages, and TCP / TLS can be subjects for future work.
+
