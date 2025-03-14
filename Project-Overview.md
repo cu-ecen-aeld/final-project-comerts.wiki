@@ -12,7 +12,7 @@ The application shall read the following parameters from the configuration file 
 * Remote IP address
 * Log file location
 
-A test application (log-client) shall also be developed and run in the user space for verification.
+A user space test application (log-client) shall also be developed for verification.
 
 ## Motivation
 
