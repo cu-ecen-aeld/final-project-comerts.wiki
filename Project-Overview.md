@@ -60,7 +60,7 @@ Test code will be hosted at (https://github.com/comerts/log-client)
 
 TBD: Include link to shared schedule wiki page below.
 
-#Future Work
+# Future Work
 
 Security concepts like encription and decription of the log messages, and TCP / TLS can be subjects for future work.
 
