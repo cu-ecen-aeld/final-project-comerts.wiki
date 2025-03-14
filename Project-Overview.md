@@ -52,6 +52,8 @@ Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-projec
 
 Application code will be hosted at (https://github.com/comerts/log-proxy)
 
+Test code will be hosted at (https://github.com/comerts/log-client)
+
 # Schedule Page
 
 TBD: Include link to shared schedule wiki page below.
