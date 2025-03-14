@@ -8,7 +8,7 @@ The goal of this project is to implement a log proxy daemon which will receive l
 * store the log messages in local files (path/file_name: /tmp/log_current);
 * archive log file when size exceeds LOG_FILE_MAX_SIZE (0x3FFFF), (archive file: /tmp/all_logs).
 
-The application shall read the following parameters from the configuration file (log.conf) at start-up:
+The application shall read the following parameters from the configuration file (/etc/log-proxy/log.conf) at start-up:
 * Remote IP address
 * Log file location
 
