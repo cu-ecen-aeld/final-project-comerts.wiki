@@ -15,6 +15,9 @@ A user space test application (log-client) shall also be developed for verificat
 
 ## Architecture
 
+![image](https://github.com/user-attachments/assets/34780cf0-3bcd-4786-ae11-34b035c1a14b)
+
+
 ## Motivation
 
 Log messages are used for monitoring the status of embedded systems. They are crucial for determining root causes of failures during development and after deployment to the field. Especially for the remote systems, it is sometimes very difficult to gather the log files. And for fail safe applications, real-time monitoring of the log data, which may include alarm information, may be necessary, or even mandatory. So, for devices with an ethernet port, such an application can be used to collect the log data.
