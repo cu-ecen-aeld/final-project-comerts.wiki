@@ -15,7 +15,7 @@ A user space test application (log-client) shall also be developed for verificat
 
 ## Architecture
 
-![image](https://github.com/user-attachments/assets/c2672319-5ea2-4e97-9669-80f2205049d1)
+![image](https://github.com/user-attachments/assets/baba6c1d-a5c7-4c90-9917-0cc7594ac08b)
 
 ## Motivation
 
