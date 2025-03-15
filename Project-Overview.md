@@ -13,6 +13,10 @@ The application shall read the following parameters from the configuration file 
 
 A user space test application (log-client) shall also be developed for verification.
 
+## Use Cases
+
+![image](https://github.com/user-attachments/assets/0a01759b-d537-40e8-a9c2-37e9cdc04ac2)
+
 ## Architecture
 
 ![image](https://github.com/user-attachments/assets/baba6c1d-a5c7-4c90-9917-0cc7594ac08b)
