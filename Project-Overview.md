@@ -63,6 +63,10 @@ Application code will be hosted at (https://github.com/comerts/log-proxy)
 
 Test code will be hosted at (https://github.com/comerts/log-client)
 
+# Team
+
+comerts
+
 # Schedule Page
 
 The project schedule is [here](https://github.com/users/comerts/projects/5/views/1).
