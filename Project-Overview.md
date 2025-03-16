@@ -65,7 +65,7 @@ Test code will be hosted at (https://github.com/comerts/log-client)
 
 # Schedule Page
 
-TBD: Include link to shared schedule wiki page below.
+The project schedule link is [here](https://github.com/users/comerts/projects/5/views/1).
 
 # Future Work
 
