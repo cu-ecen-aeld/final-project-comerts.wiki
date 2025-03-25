@@ -8,8 +8,8 @@ The goal of this project is to implement a log proxy daemon which will receive l
 * archive log file when size exceeds LOG_FILE_MAX_SIZE (0x3FFFF), (archive file: /tmp/all_logs).
 
 The application shall read the following parameters from the configuration file (/etc/log-proxy/log.conf) at start-up:
+* Log Enable/Disable
 * Remote IP address
-* Log file location
 
 A user space test application (log-client) shall also be developed for verification.
 
