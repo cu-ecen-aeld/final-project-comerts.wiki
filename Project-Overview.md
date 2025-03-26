@@ -49,6 +49,8 @@ The project shall be based on the Assignment 7 Part 2 Yocto implementation.
 * Creating a userspace network connection in Linux
 * Linux file handling
 
+No content covered in previous assignments, lectures, or book sections shall be used with this project.
+
 # New Content
 
 The course content shall be extended in the following context:
