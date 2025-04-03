@@ -9,6 +9,7 @@ The goal of this project is to implement a log proxy daemon which will receive l
 
 The application shall read the following parameters from the configuration file (/etc/log-proxy/log.conf) at start-up:
 * Log Enable/Disable
+* Log File Write Enable/Disable
 * Remote IP address
 
 A user space test application (log-client) shall also be developed for verification.
