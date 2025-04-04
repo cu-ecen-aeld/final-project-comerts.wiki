@@ -1,5 +1,5 @@
 # Overview
-This page provides an overview of comerts's contribution to the AESD Final Project
+This page provides an overview of Comert's contribution to the AESD Final Project
 
 # Video Outline
 See <TODO: insert link to video>
