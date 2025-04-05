@@ -2,7 +2,7 @@
 This page provides an overview of Comert's contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See [Final Project Demo Video](https://drive.google.com/file/d/1lOgR40hGYEes4WrEWtQQii-cwJ7CIPnk/view?usp=drive_link)
 
 The video demonstrates:
 
